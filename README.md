@@ -31,8 +31,8 @@ Ssembatya, H., Kern, J. D., Qian, J. (2026). Supporting code for Ssembatya et al
 ### Output data
 |       Dataset                                              |   Repository Link                              |                   DOI                             |
 |:----------------------------------------------------------:|-----------------------------------------------:|:-------------------------------------------------:|
-|     Dataset 4 outputs                                      | https://github.com/sembahen/GO-ERCOT-2026      | NA                                                |
-
+|     Outputs                                                | https://github.com/sembahen/GO-ERCOT-2026      | NA                                                |
+   
 
 
 ## Contributing modeling software
