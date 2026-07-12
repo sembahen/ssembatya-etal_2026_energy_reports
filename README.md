@@ -26,48 +26,18 @@ Ssembatya, H., Kern, J. D., Qian, J. (2026). Supporting code for Ssembatya et al
 |       Dataset                                   |               Repository Link                                   |               DOI                        |
 |:-----------------------------------------------:|:---------------------------------------------------------------:|:----------------------------------------:|
 |   Outage datasets                               | xx                                                              | NA                                       |
-|   FIScH Output                                  | https://github.com/HydroWIRES-PNNL/broman-etal_2025_wrr         | xx                                       |
+|   GO ERCOT                                      | https://github.com/sembahen/GO-ERCOT-2026                       | xx                                       |
 
 ### Output data
-Reference for each minted data source for your output data.  For example:
+|       Dataset                                              |   Repository Link                              |                   DOI                             |
+|:----------------------------------------------------------:|-----------------------------------------------:|:-------------------------------------------------:|
+|     Dataset 4 outputs                                      | https://github.com/sembahen/GO-ERCOT-2026      | NA                                                |
 
-Human, I.M. (2021). My output dataset name [Data set]. DataHub. https://doi.org/some-doi-number
-
-_your output data references here_
 
 
 ## Contributing modeling software
-| Model | Version | Repository Link | DOI |
-|-------|---------|-----------------|-----|
-| model 1 | version | link to code repository | link to DOI dataset |
-| model 2 | version | link to code repository | link to DOI dataset |
-| component 1 | version | link to code repository | link to DOI dataset |
+|  Model   | Version |         Repository Link                            | DOI |
+|:--------:|:-------:|:--------------------------------------------------:|:---:|
+| GO-WEST    |  NA      | https://github.com/romulus97/IM3-GO-WEST/tree/3_Years_Parameter_Search_Version       | NA                                               |
 
-## Reproduce my experiment
-Fill in detailed info here or link to other documentation to thoroughly walkthrough how to use the contents of this repository to reproduce your experiment. Below is an example.
-
-
-1. Install the software components required to conduct the experiment from [contributing modeling software](#contributing-modeling-software)
-2. Download and install the supporting [input data](#input-data) required to conduct the experiment
-3. Run the following scripts in the `workflow` directory to re-create this experiment:
-
-| Script Name | Description | How to Run |
-| --- | --- | --- |
-| `step_one.py` | Script to run the first part of my experiment | `python3 step_one.py -f /path/to/inputdata/file_one.csv` |
-| `step_two.py` | Script to run the second part of my experiment | `python3 step_two.py -o /path/to/my/outputdir` |
-
-4. Download and unzip the [output data](#output-data) from my experiment 
-5. Run the following scripts in the `workflow` directory to compare my outputs to those from the publication
-
-| Script Name | Description | How to Run |
-| --- | --- | --- |
-| `compare.py` | Script to compare my outputs to the original | `python3 compare.py --orig /path/to/original/data.csv --new /path/to/new/data.csv` |
-
-## Reproduce my figures
-Use the scripts found in the `figures` directory to reproduce the figures used in this publication.
-
-| Figure Number(s) | Script Name | Description | How to Run |
-| --- | --- | --- | --- |
-| 1, 2 | `generate_plot.py` | Description of figure, ie. "Plots the difference between our two scenarios" | `python3 generate_plot.py -input /path/to/inputs -output /path/to/outuptdir` |
-| 3 | `generate_figure.py` | Description of figure, ie. "Shows how the mean and peak differences are calculated" | `python3 generate_figure.py -input /path/to/inputs -output /path/to/outuptdir` |
 
