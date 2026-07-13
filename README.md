@@ -1,6 +1,6 @@
 ##DOI coming soon
 
-# ssembatya-etal_2026_submitted_to_environmental_research_energy
+## ssembatya-etal_2026_submitted_to_environmental_research_energy
 
 **Quantifying the Value of Power Plant Outage Data in Calibrating Power System Models**
 
