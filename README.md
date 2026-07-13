@@ -25,7 +25,7 @@ Ssembatya, H., Kern, J. D., Qian, J. (2026). Supporting code for Ssembatya et al
 ### Input data
 |       Dataset                                   |               Repository Link                                   |               DOI                        |
 |:-----------------------------------------------:|:---------------------------------------------------------------:|:----------------------------------------:|
-|   Outage datasets                               | xx                                                              | NA                                       |
+|   Outage datasets                               | "Outage dataset" folder                                                             | NA                                       |
 |   GO ERCOT                                      | https://github.com/sembahen/GO-ERCOT-2026                       | xx                                       |
 
 ### Output data
